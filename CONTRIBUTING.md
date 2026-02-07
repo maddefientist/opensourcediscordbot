@@ -1,6 +1,6 @@
-# Contributing to SlopeGuardian
+# Contributing to MadGuardian
 
-Thanks for improving SlopeGuardian.
+Thanks for improving MadGuardian.
 
 ## Ground Rules
 

@@ -1,5 +1,5 @@
 {
-  "name": "slopeguardian",
+  "name": "madguardian",
   "version": "1.0.0",
   "description": "Open-source Discord captcha and anti-bot entry verification bot with tickets and onboarding tools",
   "main": "dist/index.js",
@@ -12,8 +12,19 @@
     "watch": "tsc --watch"
   },
   "keywords": ["discord", "bot", "captcha", "anti-bot", "verification", "onboarding", "tickets", "moderation"],
-  "author": "",
+  "author": "MadDefientist",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maddefientist/opensourcediscordbot.git"
+  },
+  "homepage": "https://github.com/maddefientist/opensourcediscordbot#readme",
+  "bugs": {
+    "url": "https://github.com/maddefientist/opensourcediscordbot/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "dependencies": {
     "@napi-rs/canvas": "^0.1.58",
     "better-sqlite3": "^11.7.0",

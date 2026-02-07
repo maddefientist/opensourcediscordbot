@@ -244,7 +244,7 @@ If you're using both verification and welcome:
 - Check bot has "Send Messages" permission in welcome channel
 - Verify welcome is enabled: `/setup view`
 - Check channel is set correctly
-- Look in logs: `./logs/slopeguardian.log`
+- Look in logs: `./logs/madguardian.log`
 
 ### Welcome image not generating
 
@@ -350,7 +350,7 @@ WELCOME!!!!! (too many exclamations/caps)
 
 Check logs for errors:
 ```bash
-tail -f ./logs/slopeguardian.log
+tail -f ./logs/madguardian.log
 ```
 
 View current config:

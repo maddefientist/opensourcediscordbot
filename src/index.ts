@@ -10,7 +10,7 @@ import { loadEvents } from './handlers/events.js';
  */
 async function main() {
   try {
-    logger.info('Starting SlopeGuardian...');
+    logger.info('Starting MadGuardian...');
 
     // Initialize database
     const db = initializeDatabase();

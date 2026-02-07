@@ -9,7 +9,7 @@ const command: Command = {
   async execute(interaction: ChatInputCommandInteraction) {
     const embed = new EmbedBuilder()
       .setColor(0x5865F2)
-      .setTitle('📚 SlopeGuardian Help')
+      .setTitle('📚 MadGuardian Help')
       .setDescription('Here are all available commands:')
       .addFields(
         {
@@ -29,7 +29,7 @@ const command: Command = {
           inline: false,
         }
       )
-      .setFooter({ text: 'SlopeGuardian - Discord Verification & Management Bot' })
+      .setFooter({ text: 'MadGuardian - Discord Verification & Management Bot' })
       .setTimestamp();
 
     await interaction.reply({ embeds: [embed], ephemeral: true });

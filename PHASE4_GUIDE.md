@@ -299,7 +299,7 @@ Subject: Login Issue
 - Check transcripts are enabled: `/setup view`
 - Verify log channel exists
 - Check bot has "Attach Files" permission in log channel
-- Look at logs: `tail -f ./logs/slopeguardian.log`
+- Look at logs: `tail -f ./logs/madguardian.log`
 
 ### Can't claim ticket
 
@@ -403,7 +403,7 @@ Look at ticket category channels
 
 Check logs:
 ```bash
-tail -f ./logs/slopeguardian.log
+tail -f ./logs/madguardian.log
 ```
 
 Test ticket creation:

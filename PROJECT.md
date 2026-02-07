@@ -1,8 +1,8 @@
-# SlopeGuardian - Discord Bot
+# MadGuardian - Discord Bot
 
 ## Overview
 
-SlopeGuardian is a production-ready, multi-guild Discord bot providing:
+MadGuardian is a production-ready, multi-guild Discord bot providing:
 - **Captcha Verification** - Image/math captcha with secure hashing
 - **Welcome System** - Messages, images, auto-role
 - **Ticket System** - Support tickets with transcripts
@@ -156,11 +156,11 @@ DISCORD_TOKEN=xxx
 DISCORD_CLIENT_ID=xxx
 
 # Optional
-DATABASE_PATH=./data/slopeguardian.db
+DATABASE_PATH=./data/madguardian.db
 WEB_ENABLED=true
 WEB_PORT=3000
 LOG_LEVEL=info
-LOG_FILE=./logs/slopeguardian.log
+LOG_FILE=./logs/madguardian.log
 PLUGINS_ENABLED=true
 NODE_ENV=production
 ```

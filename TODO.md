@@ -1,8 +1,8 @@
-# SlopeGuardian - Development Todo List
+# MadGuardian - Development Todo List
 
 ## Project Overview
 
-**SlopeGuardian** is a production-ready, multi-guild Discord bot built with:
+**MadGuardian** is a production-ready, multi-guild Discord bot built with:
 - **Runtime**: Node.js 20+ with TypeScript (strict mode, ESM)
 - **Discord Library**: discord.js v14
 - **Database**: SQLite with better-sqlite3 (WAL mode)
@@ -208,7 +208,7 @@ GET  /api/stats           - Bot statistics
 | 7.7 | Update Dockerfile for production | `docker/Dockerfile` | ✅ DONE |
 | 7.8 | Create docker-compose.prod.yml | `docker/docker-compose.prod.yml` | ⬜ TODO |
 | 7.9 | Add environment validation | `src/config/index.ts` | ✅ DONE |
-| 7.10 | Create systemd service file | `deploy/slopeguardian.service` | ⬜ TODO |
+| 7.10 | Create systemd service file | `deploy/madguardian.service` | ⬜ TODO |
 
 ---
 
@@ -348,19 +348,19 @@ npm run dev            # Build + Start
 
 ### Database Location
 ```
-./data/slopeguardian.db
+./data/madguardian.db
 ```
 
 ### Logs Location
 ```
-./logs/slopeguardian.log
+./logs/madguardian.log
 ```
 
 ### Environment Variables
 ```env
 DISCORD_TOKEN=xxx        # Required
 DISCORD_CLIENT_ID=xxx    # Required
-DATABASE_PATH=./data/slopeguardian.db
+DATABASE_PATH=./data/madguardian.db
 WEB_ENABLED=true
 WEB_PORT=3000
 LOG_LEVEL=info

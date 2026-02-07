@@ -1,3 +1,4 @@
+import { randomBytes } from 'node:crypto';
 import { config as dotenvConfig } from 'dotenv';
 import { BotConfig } from '../types/index.js';
 
@@ -22,7 +23,7 @@ export function loadConfig(): BotConfig {
       clientSecret: process.env.DISCORD_CLIENT_SECRET,
     },
     database: {
-      path: process.env.DATABASE_PATH || './data/slopeguardian.db',
+      path: process.env.DATABASE_PATH || './data/madguardian.db',
     },
     web: {
       enabled: process.env.WEB_ENABLED !== 'false',
@@ -34,7 +35,7 @@ export function loadConfig(): BotConfig {
     },
     logging: {
       level: process.env.LOG_LEVEL || 'info',
-      file: process.env.LOG_FILE || './logs/slopeguardian.log',
+      file: process.env.LOG_FILE || './logs/madguardian.log',
     },
     plugins: {
       enabled: process.env.PLUGINS_ENABLED !== 'false',
@@ -45,9 +46,7 @@ export function loadConfig(): BotConfig {
 }
 
 function generateRandomSecret(): string {
-  return Array.from({ length: 32 }, () =>
-    Math.random().toString(36).substring(2)
-  ).join('').substring(0, 64);
+  return randomBytes(32).toString('hex');
 }
 
 export const config = loadConfig();
