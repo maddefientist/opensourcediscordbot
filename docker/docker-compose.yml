@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  slopeguardian:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: slopeguardian
+    restart: unless-stopped
+    env_file:
+      - ../.env
+    volumes:
+      - ../data:/app/data
+      - ../logs:/app/logs
+      - ../plugins:/app/plugins
+    ports:
+      - "3000:3000"
+    networks:
+      - slopeguardian-net
+
+networks:
+  slopeguardian-net:
+    driver: bridge
